@@ -6,26 +6,24 @@ const specialImages = {
         
     "12-31":"special/12-31.png",
 
-    "1-1":"special/1-1.jpg",
+    "01-01":"special/1-1.jpg",
 
-    "1-11":"special/1-11.jpg",
+    "01-11":"special/01-11.jpg",
 
     "10-31":"special/10-31.jpg",
 
     "11-23":"special/11-23.jpg",
     
-    "11-3":"special/11-3.jpg",
+    "11-03":"special/11-03.jpg",
     
-    "2-3":"special/2-3.jpg",
+    "02-03":"special/02-03.jpg",
     
-    "3-3":"special/3-3.jpg",
+    "03-03":"special/03-03.jpg",
 
-    "5-3":"special/5-3.jpg",
+    "05-03":"special/05-03.jpg",
 
-    "5-5":"special/5-5.jpg",
-
-    "7-7":"special/7-7.jpg",
+    "05-05":"special/05-05.jpg",
     
-    "8-11":"special/8-11.jpg"
+    "08-11":"special/8-11.jpg"
 
 };
