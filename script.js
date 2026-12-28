@@ -1,3 +1,4 @@
+
 // ======================================
 // 日めくりカレンダー
 // script.js
@@ -49,15 +50,6 @@ function getImagePath() {
 
     const key = `${month}-${day}`;
 
-    // special.js がある場合
-
-function getImagePath() {
-
-    const month = zero(currentDate.getMonth() + 1);
-    const day = zero(currentDate.getDate());
-
-    const key = `${month}-${day}`;
-
     // 特別画像を優先
     if (
         typeof specialImages !== "undefined" &&
@@ -65,11 +57,6 @@ function getImagePath() {
     ) {
         return specialImages[key];
     }
-
-    // 通常画像
-    return `images/${day}.png`;
-
-}
 
     // 通常画像
     return `images/${day}.png`;
